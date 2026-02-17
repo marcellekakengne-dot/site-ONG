@@ -1,0 +1,192 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+    background:#edf2ff;
+    color:#222;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:#0b3d91;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    flex-wrap:wrap;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+header h1{
+    font-size:26px;
+}
+
+/* NAV */
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* MAIN */
+mainContent{
+    display:block;
+}
+
+/* SECTION INTRO */
+.section1{
+    background:#e6efff;
+    padding:60px 40px;
+    text-align:center;
+}
+
+.section1 img{
+    width:300px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+/* ARTICLES MISSIONS */
+#a1{
+    margin-top:40px;
+    background:#dfe9ff;
+    padding:25px;
+    border-radius:10px;
+}
+
+#a1 img{
+    width:250px;
+    margin:15px 0;
+    border-radius:10px;
+}
+
+/* SECTION ACTIVITES */
+.section2{
+    background:#eaf1ff;
+    padding:60px 40px;
+}
+
+.section2 article{
+    background:#dfe9ff;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+.section2 img{
+    width:250px;
+    margin:15px 0;
+    border-radius:10px;
+}
+
+/* BOUTON */
+#voirplus{
+    display:block;
+    margin:40px auto;
+    padding:12px 25px;
+    background:#0b3d91;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#voirplus:hover{
+    background:#ffd700;
+    color:#0b3d91;
+}
+
+/* VOLONTARIAT */
+#volontariat{
+    background:#08245a;
+    color:white;
+    padding:60px 40px;
+    border-radius:10px;
+    margin:40px;
+}
+
+form{
+    max-width:600px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    margin-top:5px;
+}
+
+button[type="submit"]{
+    background:#ffd700;
+    color:#0b3d91;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button[type="submit"]:hover{
+    background:white;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .section1 img,
+    .section2 img,
+    #a1 img{
+        width:100%;
+    }
+}
